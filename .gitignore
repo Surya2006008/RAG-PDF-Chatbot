@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Uploaded PDFs
+data/
+
+# FAISS Vector Databases
+faiss_index/
+faiss_indexes/
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
